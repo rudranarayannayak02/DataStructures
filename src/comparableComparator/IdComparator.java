@@ -9,5 +9,9 @@ public class IdComparator implements Comparator <Emp> {
 		
 		return o1.getId()-o2.getId();
 	}
+	
+	public static void sayHello() {
+		System.out.println("Hello");
+	}
 
 }
